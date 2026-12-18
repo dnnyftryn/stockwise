@@ -1,0 +1,63 @@
+
+### Create Product
+POST http://localhost:8081/api/products
+Content-Type: application/json
+
+{
+  "name": "Beras Premium",
+  "sku": "BRG-001",
+  "price": 75000,
+  "unit": "kg"
+}
+
+###
+
+### Get All Products
+GET http://localhost:8081/api/products
+
+###
+
+### Get Product By ID
+GET http://localhost:8081/api/products/5
+
+###
+
+### Update Product
+PUT http://localhost:8081/api/products/5
+Content-Type: application/json
+
+{
+  "name": "Beras Premium Update",
+  "sku": "BRG-001",
+  "price": 80000,
+  "unit": "kg"
+}
+
+###
+
+### Delete Product
+DELETE http://localhost:8081/api/products/5
+### 404 - Product Not Found
+GET http://localhost:8081/api/products/999
+
+### 409 - Duplicate SKU
+POST http://localhost:8081/api/products
+Content-Type: application/json
+
+{
+  "name": "Beras Premium",
+  "sku": "BRG-001",
+  "price": 75000,
+  "unit": "kg"
+}
+
+### 400 - Validation Failed
+POST http://localhost:8081/api/products
+Content-Type: application/json
+
+{
+  "name": "",
+  "sku": "",
+  "price": 0,
+  "unit": ""
+}
