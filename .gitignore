@@ -1,1 +1,38 @@
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Gradle
+.gradle/
+**/.gradle/
+build/
+**/build/
+
+# Compiled files
+*.class
+*.jar
+*.war
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+
+# Local API testing files
+**/request.http
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Compiled output
+**/bin/
